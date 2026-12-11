@@ -1,0 +1,22 @@
+# ShardPowers configuration
+laser:
+  range: 28.0
+  damage: 10.0
+  cooldown-seconds: 8
+  step-size: 0.35
+  root-seconds: 2
+  pierce-entities: true
+  bypass-armor: true
+green:
+  dodge-chance-percent: 15
+  dodge-cooldown-seconds: 5
+black:
+  corrupted-duration-seconds: 4
+effects:
+  blue-slow-seconds: 3
+  red-weakness-seconds: 4
+  yellow-vulnerability-seconds: 3
+  orange-cooling-seconds: 4
+  purple-absorption-drain-seconds: 3
+  pink-healing-block-seconds: 3
+  brown-conduit-disruption-seconds: 4

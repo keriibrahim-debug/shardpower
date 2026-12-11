@@ -1,0 +1,14 @@
+name: ShardPowers
+version: 1.0.0
+main: com.spearsmp.shardpowers.ShardPowers
+api-version: '1.21'
+author: SpearSMP
+description: Custom shard abilities and laser system for SpearSMP
+commands:
+  shard:
+    description: Give shard items
+    usage: /shard give <player> <blue|red|yellow|green|orange|purple|pink|brown|black>
+    permission: shardpowers.admin
+permissions:
+  shardpowers.admin:
+    default: op
